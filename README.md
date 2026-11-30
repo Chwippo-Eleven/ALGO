@@ -98,8 +98,8 @@
 
 <br />
 
-### 🟨 11-27 데일리 문제
-[적록색약](https://acmicpc.net/problem/10026)
+### 🟨 11-30 데일리 문제
+[상품을 구매한 회원 비율 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/131534?language=mysql)
 
 <br />
 
