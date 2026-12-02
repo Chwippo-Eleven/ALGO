@@ -98,8 +98,8 @@
 
 <br />
 
-### 🟨 12-01 데일리 문제
-[청소년 상어](https://acmicpc.net/problem/19236)
+### 🟨 12-02 데일리 문제
+[베스트앨범](https://school.programmers.co.kr/learn/courses/30/lessons/42579)
 
 <br />
 
