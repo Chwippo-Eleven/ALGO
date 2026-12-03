@@ -101,7 +101,7 @@
 <br />
 
 ### 🟨 12-03 데일리 문제
-[쿼드트리](hhttps://acmicpc.net/problem/1992)
+[쿼드트리](https://www.acmicpc.net/problem/1992)
 
 <br />
 
