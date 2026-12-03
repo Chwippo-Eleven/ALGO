@@ -140,7 +140,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <a xlink:href="https://github.com/Woody-Hill" target="_blank">
 <text x="0" y="164" class="name">김준우</text>
 </a>
-<text x="72" y="164" class="score">2470점</text>
+<text x="72" y="164" class="score">2530점</text>
 <rect x="125" y="152" width="88" height="17" rx="8.5" fill="#1f6feb"/>
 <text x="169.0" y="163.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-02" target="_blank">
@@ -234,16 +234,16 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="594" y="153" width="14" height="14" rx="3" fill="#ebedf0">
-<title>김준우 · 11-30 · 미제출</title>
+<rect x="594" y="153" width="14" height="14" rx="3" fill="#216e39">
+<title>김준우 · 11-30 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="612" y="153" width="14" height="14" rx="3" fill="#ebedf0">
-<title>김준우 · 12-01 · 미제출</title>
+<rect x="612" y="153" width="14" height="14" rx="3" fill="#216e39">
+<title>김준우 · 12-01 · 풀이 완료</title>
 </rect>
 </a>
-<text x="648" y="164" class="stat">이번달 참여 0회 · 최장 스트릭 86일</text>
+<text x="648" y="164" class="stat">이번달 참여 1회 · 최장 스트릭 88일</text>
 <a xlink:href="https://github.com/ye0ngeun" target="_blank">
 <text x="0" y="192" class="name">이영은</text>
 </a>
@@ -354,7 +354,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <a xlink:href="https://github.com/oneul0" target="_blank">
 <text x="0" y="220" class="name">김기훈</text>
 </a>
-<text x="72" y="220" class="score">2082점</text>
+<text x="72" y="220" class="score">2094점</text>
 <rect x="125" y="208" width="88" height="17" rx="8.5" fill="#1f6feb"/>
 <text x="169.0" y="219.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-02" target="_blank">
@@ -448,8 +448,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="594" y="209" width="14" height="14" rx="3" fill="#ebedf0">
-<title>김기훈 · 11-30 · 미제출</title>
+<rect x="594" y="209" width="14" height="14" rx="3" fill="#216e39">
+<title>김기훈 · 11-30 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
@@ -782,7 +782,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <a xlink:href="https://github.com/Sangyoon-Shin" target="_blank">
 <text x="0" y="332" class="name">신상윤</text>
 </a>
-<text x="72" y="332" class="score">1106점</text>
+<text x="72" y="332" class="score">1126점</text>
 <rect x="125" y="320" width="88" height="17" rx="8.5" fill="#1f6feb"/>
 <text x="169.0" y="331.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-02" target="_blank">
@@ -871,8 +871,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-27" target="_blank">
-<rect x="576" y="321" width="14" height="14" rx="3" fill="#ebedf0">
-<title>신상윤 · 11-27 · 미제출</title>
+<rect x="576" y="321" width="14" height="14" rx="3" fill="#216e39">
+<title>신상윤 · 11-27 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
@@ -881,9 +881,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="612" y="321" width="14" height="14" rx="3" fill="#ebedf0">
-<title>신상윤 · 12-01 · 미제출</title>
+<rect x="612" y="321" width="14" height="14" rx="3" fill="#216e39">
+<title>신상윤 · 12-01 · 풀이 완료</title>
 </rect>
 </a>
-<text x="648" y="332" class="stat">이번달 참여 0회 · 최장 스트릭 19일</text>
+<text x="648" y="332" class="stat">이번달 참여 1회 · 최장 스트릭 19일</text>
 </svg>
