@@ -832,12 +832,16 @@ def generate_daily_folder(
     daily_title: str,
     links: list[tuple[str, str]],
     members: list[dict[str, object]],
+    *,
+    target_date: date | None = None,
 ) -> None:
     safe_title = sanitize(daily_title)
     if not safe_title:
         raise ValueError("데일리 문제 제목이 비어 있습니다.")
 
-    target_date = resolve_daily_date(daily_title)
+    target_date = target_date or resolve_daily_date(daily_title)
+    if target_date.strftime("%m-%d") != safe_title:
+        raise ValueError("Date and folder title do not match")
     month_directory = TARGET_ROOT / target_date.strftime("%Y-%m")
     daily_directory = month_directory / safe_title
 
@@ -936,10 +940,8 @@ def main() -> None:
             report_duplicates(duplicates)
             sys.exit(1)
 
-        member_section = extract_member_section(readme_text)
-        all_members = extract_members(member_section)
-        duty_order = load_duty_order()
-        members = select_duty_members(all_members, duty_order)
+        from member_config import ordered_members
+        members = ordered_members(load_duty_order())
 
         print(f"daily_blocks_count: {len(daily_blocks)}")
         print(f"duty_members_count: {len(members)}")

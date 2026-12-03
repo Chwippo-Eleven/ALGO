@@ -70,41 +70,10 @@ def now_kst() -> datetime:
 # README에서 현재 활성 멤버 추출
 # =========================================================
 
-def get_active_members(
-    readme: str,
-) -> dict[str, str]:
-
-    members: dict[str, str] = {}
-
-    for match in MEMBER_PATTERN.finditer(readme):
-
-        username = html.unescape(
-            match.group("username")
-        ).strip()
-
-        name = re.sub(
-            r"<[^>]+>",
-            "",
-            match.group("name"),
-        )
-
-        name = html.unescape(name).strip()
-
-        if not username:
-            continue
-
-        members[username] = (
-            name
-            or username
-        )
-
-    if not members:
-        raise ValueError(
-            "README에서 활성 스터디 멤버를 "
-            "찾지 못했습니다."
-        )
-
-    return members
+def get_active_members(readme: str) -> dict[str, str]:
+    """Load active roster from members.json; retain the legacy call signature."""
+    from member_config import active_members
+    return active_members()
 
 
 # =========================================================

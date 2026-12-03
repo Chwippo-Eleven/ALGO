@@ -1,0 +1,14 @@
+{
+  "members": [
+    {"username": "oneul0", "name": "김기훈", "languages": ["java"], "active": true},
+    {"username": "yeonju73", "name": "박연주", "languages": ["java"], "active": false},
+    {"username": "Sangyoon-Shin", "name": "신상윤", "languages": ["java"], "active": true},
+    {"username": "BBZJUN", "name": "강재준", "languages": ["java"], "active": true},
+    {"username": "yonseeee", "name": "김세연", "languages": ["java"], "active": true},
+    {"username": "ye0ngeun", "name": "이영은", "languages": ["python"], "active": true},
+    {"username": "Woody-Hill", "name": "김준우", "languages": ["java"], "active": true},
+    {"username": "yeeunma", "name": "마예은", "languages": ["python"], "active": true},
+    {"username": "hyunji-ch5i15", "name": "최현지", "languages": ["java"], "active": false},
+    {"username": "qkrcjsdlr10", "name": "박천익", "languages": ["java"], "active": true}
+  ]
+}
