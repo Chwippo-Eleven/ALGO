@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-03 데일리 문제
-[쿼드트리](https://www.acmicpc.net/problem/1992)
+### 🟨 12-04 데일리 문제
+[토마토](https://acmicpc.net/problem/7576)
 
 <br />
 
