@@ -3,7 +3,7 @@
 > 이 파일은 GitHub Actions가 자동으로 생성합니다.
 > 문제 중복 여부는 URL 기준으로 판단합니다.
 
-총 문제 수: **90**
+총 문제 수: **91**
 
 | 날짜 | 플랫폼 | 문제 | URL |
 |---|---|---|---|
@@ -97,3 +97,4 @@
 | 2026-12-01 | BOJ | 청소년 상어 | https://acmicpc.net/problem/19236 |
 | 2026-12-02 | PGS | 베스트앨범 | https://school.programmers.co.kr/learn/courses/30/lessons/42579 |
 | 2026-12-03 | BOJ | 쿼드트리 | https://www.acmicpc.net/problem/1992 |
+| 2026-12-04 | BOJ | 토마토 | https://acmicpc.net/problem/7576 |
