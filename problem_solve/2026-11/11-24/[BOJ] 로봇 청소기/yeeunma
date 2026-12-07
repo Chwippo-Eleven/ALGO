@@ -1,0 +1,51 @@
+N,M = map(int, input().split())
+r,c,d = map(int, input().split()) # d가 0:북, 1:동, 2:남, 3:서
+
+board = [list(map(int,input().split())) for _ in range(N)]
+
+dr = [-1, 0, 1, 0]
+dc = [0, 1, 0, -1]
+
+answer = 0
+
+while True:
+    # 현재 칸이 청소되지 않았다면 청소
+    if board[r][c] == 0:
+        board[r][c] = 2
+        answer += 1
+    
+    # 주변 4칸 중 청소되지 않은 빈 칸이 있는지 확인
+    has_empty = False
+    for i in range(4):
+        nr = r+dr[i]
+        nc = c+dc[i]
+        
+        # 청소되지 않은 빈 칸이 있다면?
+        if 0<=nr<=N-1 and 0<=nc<=M-1 and board[nr][nc]==0:
+            has_empty = True
+            break
+    
+    # 주변에 청소되지 않은 빈 칸이 있는 경우
+    if has_empty:
+        # 반시계 방향 회전
+        d = (d - 1) % 4
+        
+        nr = r+dr[d]
+        nc = c+dc[d]
+        
+        if board[nr][nc] == 0:
+            r = nr
+            c = nc
+        
+    else:
+        # 후진할 좌표 구하기
+        nr = r - dr[d]
+        nc = c - dc[d]
+        
+        if board[nr][nc] == 1:
+            break
+        
+        r = nr
+        c = nc
+    
+print(answer)
