@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-04 데일리 문제
-[토마토](https://acmicpc.net/problem/7576)
+### 🟨 12-07 데일리 문제
+[회전 초밥](https://acmicpc.net/problem/2531)
 
 <br />
 
