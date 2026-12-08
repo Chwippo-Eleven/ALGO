@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-07 데일리 문제
-[회전 초밥](https://acmicpc.net/problem/2531)
+### 🟨 12-08 데일리 문제
+[옥상 정원 꾸미기](https://acmicpc.net/problem/6198)
 
 <br />
 
