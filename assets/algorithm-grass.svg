@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="369" viewBox="0 0 900 369" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="341" viewBox="0 0 900 341" role="img" aria-labelledby="title desc">
 <title id="title">매일알고 알고리즘 잔디</title>
 <desc id="desc">최근 20회차의 풀이 현황과 전체 기간 누적 통계</desc>
 <style>
@@ -244,646 +244,539 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <text x="648" y="164" class="stat">이번달 참여 4회 · 최장 스트릭 91일</text>
-<a xlink:href="https://github.com/ye0ngeun" target="_blank">
-<text x="0" y="192" class="name">이영은</text>
-</a>
-<text x="72" y="192" class="score">688점</text>
-<rect x="125" y="180" width="88" height="17" rx="8.5" fill="#8250df"/>
-<text x="169.0" y="191.5" class="badge" text-anchor="middle">PLATINUM</text>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-06" target="_blank">
-<rect x="270" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-06 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
-<rect x="288" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-09 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-10" target="_blank">
-<rect x="306" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-10 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-11" target="_blank">
-<rect x="324" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-11 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-12" target="_blank">
-<rect x="342" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-12 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-16" target="_blank">
-<rect x="360" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-16 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-17" target="_blank">
-<rect x="378" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-17 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-18" target="_blank">
-<rect x="396" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-18 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-19" target="_blank">
-<rect x="414" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-19 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-23" target="_blank">
-<rect x="432" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-23 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-24" target="_blank">
-<rect x="450" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-24 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-25" target="_blank">
-<rect x="468" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-25 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-26" target="_blank">
-<rect x="486" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-26 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-27" target="_blank">
-<rect x="504" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-27 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="522" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 11-30 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="540" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 12-01 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-02" target="_blank">
-<rect x="558" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 12-02 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-03" target="_blank">
-<rect x="576" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 12-03 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-04" target="_blank">
-<rect x="594" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 12-04 · 미제출</title>
-</rect>
-</a>
-<a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-07" target="_blank">
-<rect x="612" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>이영은 · 12-07 · 미제출</title>
-</rect>
-</a>
-<text x="648" y="192" class="stat">이번달 참여 0회 · 최장 스트릭 19일</text>
 <a xlink:href="https://github.com/oneul0" target="_blank">
-<text x="0" y="220" class="name">김기훈</text>
+<text x="0" y="192" class="name">김기훈</text>
 </a>
-<text x="72" y="220" class="score">2114점</text>
-<rect x="125" y="208" width="88" height="17" rx="8.5" fill="#1f6feb"/>
-<text x="169.0" y="219.5" class="badge" text-anchor="middle">DIAMOND</text>
+<text x="72" y="192" class="score">2114점</text>
+<rect x="125" y="180" width="88" height="17" rx="8.5" fill="#1f6feb"/>
+<text x="169.0" y="191.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-06" target="_blank">
-<rect x="270" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="270" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-06 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
-<rect x="288" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="288" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-09 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-10" target="_blank">
-<rect x="306" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="306" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-10 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-11" target="_blank">
-<rect x="324" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="324" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-11 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-12" target="_blank">
-<rect x="342" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="342" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 11-12 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-16" target="_blank">
-<rect x="360" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="360" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-16 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-17" target="_blank">
-<rect x="378" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="378" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-17 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-18" target="_blank">
-<rect x="396" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="396" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-18 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-19" target="_blank">
-<rect x="414" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="414" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 11-19 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-23" target="_blank">
-<rect x="432" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="432" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 11-23 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-24" target="_blank">
-<rect x="450" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="450" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 11-24 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-25" target="_blank">
-<rect x="468" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="468" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 11-25 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-26" target="_blank">
-<rect x="486" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="486" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 11-26 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-27" target="_blank">
-<rect x="504" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="504" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-27 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="522" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="522" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 11-30 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="540" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="540" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 12-01 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-02" target="_blank">
-<rect x="558" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="558" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 12-02 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-03" target="_blank">
-<rect x="576" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="576" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 12-03 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-04" target="_blank">
-<rect x="594" y="209" width="14" height="14" rx="3" fill="#216e39">
+<rect x="594" y="181" width="14" height="14" rx="3" fill="#216e39">
 <title>김기훈 · 12-04 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-07" target="_blank">
-<rect x="612" y="209" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="612" y="181" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김기훈 · 12-07 · 미제출</title>
 </rect>
 </a>
-<text x="648" y="220" class="stat">이번달 참여 2회 · 최장 스트릭 67일</text>
+<text x="648" y="192" class="stat">이번달 참여 2회 · 최장 스트릭 67일</text>
 <a xlink:href="https://github.com/BBZJUN" target="_blank">
-<text x="0" y="248" class="name">강재준</text>
+<text x="0" y="220" class="name">강재준</text>
 </a>
-<text x="72" y="248" class="score">776점</text>
-<rect x="125" y="236" width="88" height="17" rx="8.5" fill="#8250df"/>
-<text x="169.0" y="247.5" class="badge" text-anchor="middle">PLATINUM</text>
+<text x="72" y="220" class="score">776점</text>
+<rect x="125" y="208" width="88" height="17" rx="8.5" fill="#8250df"/>
+<text x="169.0" y="219.5" class="badge" text-anchor="middle">PLATINUM</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-06" target="_blank">
-<rect x="270" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="270" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-06 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
-<rect x="288" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="288" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-09 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-10" target="_blank">
-<rect x="306" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="306" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-10 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-11" target="_blank">
-<rect x="324" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="324" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-11 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-12" target="_blank">
-<rect x="342" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="342" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-12 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-16" target="_blank">
-<rect x="360" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="360" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-16 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-17" target="_blank">
-<rect x="378" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="378" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-17 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-18" target="_blank">
-<rect x="396" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="396" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-18 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-19" target="_blank">
-<rect x="414" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="414" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-19 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-23" target="_blank">
-<rect x="432" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="432" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-23 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-24" target="_blank">
-<rect x="450" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="450" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-24 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-25" target="_blank">
-<rect x="468" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="468" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-25 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-26" target="_blank">
-<rect x="486" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="486" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-26 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-27" target="_blank">
-<rect x="504" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="504" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-27 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="522" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="522" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 11-30 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="540" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="540" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 12-01 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-02" target="_blank">
-<rect x="558" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="558" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 12-02 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-03" target="_blank">
-<rect x="576" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="576" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 12-03 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-04" target="_blank">
-<rect x="594" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="594" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 12-04 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-07" target="_blank">
-<rect x="612" y="237" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="612" y="209" width="14" height="14" rx="3" fill="#ebedf0">
 <title>강재준 · 12-07 · 미제출</title>
 </rect>
 </a>
-<text x="648" y="248" class="stat">이번달 참여 0회 · 최장 스트릭 20일</text>
+<text x="648" y="220" class="stat">이번달 참여 0회 · 최장 스트릭 20일</text>
 <a xlink:href="https://github.com/yonseeee" target="_blank">
-<text x="0" y="276" class="name">김세연</text>
+<text x="0" y="248" class="name">김세연</text>
 </a>
-<text x="72" y="276" class="score">1168점</text>
-<rect x="125" y="264" width="88" height="17" rx="8.5" fill="#1f6feb"/>
-<text x="169.0" y="275.5" class="badge" text-anchor="middle">DIAMOND</text>
+<text x="72" y="248" class="score">1168점</text>
+<rect x="125" y="236" width="88" height="17" rx="8.5" fill="#1f6feb"/>
+<text x="169.0" y="247.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-06" target="_blank">
-<rect x="270" y="265" width="14" height="14" rx="3" fill="#216e39">
+<rect x="270" y="237" width="14" height="14" rx="3" fill="#216e39">
 <title>김세연 · 11-06 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
-<rect x="288" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="288" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-09 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-10" target="_blank">
-<rect x="306" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="306" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-10 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-11" target="_blank">
-<rect x="324" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="324" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-11 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-12" target="_blank">
-<rect x="342" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="342" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-12 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-16" target="_blank">
-<rect x="360" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="360" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-16 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-17" target="_blank">
-<rect x="378" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="378" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-17 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-18" target="_blank">
-<rect x="396" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="396" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-18 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-19" target="_blank">
-<rect x="414" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="414" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-19 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-23" target="_blank">
-<rect x="432" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="432" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-23 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-24" target="_blank">
-<rect x="450" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="450" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-24 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-25" target="_blank">
-<rect x="468" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="468" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-25 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-26" target="_blank">
-<rect x="486" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="486" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-26 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-27" target="_blank">
-<rect x="504" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="504" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-27 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="522" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="522" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 11-30 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="540" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="540" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 12-01 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-02" target="_blank">
-<rect x="558" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="558" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 12-02 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-03" target="_blank">
-<rect x="576" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="576" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 12-03 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-04" target="_blank">
-<rect x="594" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="594" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 12-04 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-07" target="_blank">
-<rect x="612" y="265" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="612" y="237" width="14" height="14" rx="3" fill="#ebedf0">
 <title>김세연 · 12-07 · 미제출</title>
 </rect>
 </a>
-<text x="648" y="276" class="stat">이번달 참여 0회 · 최장 스트릭 37일</text>
+<text x="648" y="248" class="stat">이번달 참여 0회 · 최장 스트릭 37일</text>
 <a xlink:href="https://github.com/yeeunma" target="_blank">
-<text x="0" y="304" class="name">마예은</text>
+<text x="0" y="276" class="name">마예은</text>
 </a>
-<text x="72" y="304" class="score">666점</text>
-<rect x="125" y="292" width="88" height="17" rx="8.5" fill="#8250df"/>
-<text x="169.0" y="303.5" class="badge" text-anchor="middle">PLATINUM</text>
+<text x="72" y="276" class="score">666점</text>
+<rect x="125" y="264" width="88" height="17" rx="8.5" fill="#8250df"/>
+<text x="169.0" y="275.5" class="badge" text-anchor="middle">PLATINUM</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-06" target="_blank">
-<rect x="270" y="293" width="14" height="14" rx="3" fill="#216e39">
+<rect x="270" y="265" width="14" height="14" rx="3" fill="#216e39">
 <title>마예은 · 11-06 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
-<rect x="288" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="288" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-09 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-10" target="_blank">
-<rect x="306" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="306" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-10 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-11" target="_blank">
-<rect x="324" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="324" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-11 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-12" target="_blank">
-<rect x="342" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="342" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-12 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-16" target="_blank">
-<rect x="360" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="360" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-16 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-17" target="_blank">
-<rect x="378" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="378" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-17 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-18" target="_blank">
-<rect x="396" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="396" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-18 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-19" target="_blank">
-<rect x="414" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="414" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-19 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-23" target="_blank">
-<rect x="432" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="432" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-23 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-24" target="_blank">
-<rect x="450" y="293" width="14" height="14" rx="3" fill="#216e39">
+<rect x="450" y="265" width="14" height="14" rx="3" fill="#216e39">
 <title>마예은 · 11-24 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-25" target="_blank">
-<rect x="468" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="468" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-25 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-26" target="_blank">
-<rect x="486" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="486" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-26 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-27" target="_blank">
-<rect x="504" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="504" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-27 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="522" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="522" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 11-30 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="540" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="540" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 12-01 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-02" target="_blank">
-<rect x="558" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="558" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 12-02 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-03" target="_blank">
-<rect x="576" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="576" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 12-03 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-04" target="_blank">
-<rect x="594" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="594" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 12-04 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-07" target="_blank">
-<rect x="612" y="293" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="612" y="265" width="14" height="14" rx="3" fill="#ebedf0">
 <title>마예은 · 12-07 · 미제출</title>
 </rect>
 </a>
-<text x="648" y="304" class="stat">이번달 참여 0회 · 최장 스트릭 19일</text>
+<text x="648" y="276" class="stat">이번달 참여 0회 · 최장 스트릭 19일</text>
 <a xlink:href="https://github.com/Sangyoon-Shin" target="_blank">
-<text x="0" y="332" class="name">신상윤</text>
+<text x="0" y="304" class="name">신상윤</text>
 </a>
-<text x="72" y="332" class="score">1186점</text>
-<rect x="125" y="320" width="88" height="17" rx="8.5" fill="#1f6feb"/>
-<text x="169.0" y="331.5" class="badge" text-anchor="middle">DIAMOND</text>
+<text x="72" y="304" class="score">1186점</text>
+<rect x="125" y="292" width="88" height="17" rx="8.5" fill="#1f6feb"/>
+<text x="169.0" y="303.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-06" target="_blank">
-<rect x="270" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="270" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-06 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
-<rect x="288" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="288" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-09 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-10" target="_blank">
-<rect x="306" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="306" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-10 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-11" target="_blank">
-<rect x="324" y="321" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="324" y="293" width="14" height="14" rx="3" fill="#ebedf0">
 <title>신상윤 · 11-11 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-12" target="_blank">
-<rect x="342" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="342" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-12 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-16" target="_blank">
-<rect x="360" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="360" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-16 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-17" target="_blank">
-<rect x="378" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="378" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-17 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-18" target="_blank">
-<rect x="396" y="321" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="396" y="293" width="14" height="14" rx="3" fill="#ebedf0">
 <title>신상윤 · 11-18 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-19" target="_blank">
-<rect x="414" y="321" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="414" y="293" width="14" height="14" rx="3" fill="#ebedf0">
 <title>신상윤 · 11-19 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-23" target="_blank">
-<rect x="432" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="432" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-23 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-24" target="_blank">
-<rect x="450" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="450" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-24 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-25" target="_blank">
-<rect x="468" y="321" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="468" y="293" width="14" height="14" rx="3" fill="#ebedf0">
 <title>신상윤 · 11-25 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-26" target="_blank">
-<rect x="486" y="321" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="486" y="293" width="14" height="14" rx="3" fill="#ebedf0">
 <title>신상윤 · 11-26 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-27" target="_blank">
-<rect x="504" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="504" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 11-27 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-30" target="_blank">
-<rect x="522" y="321" width="14" height="14" rx="3" fill="#ebedf0">
+<rect x="522" y="293" width="14" height="14" rx="3" fill="#ebedf0">
 <title>신상윤 · 11-30 · 미제출</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-01" target="_blank">
-<rect x="540" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="540" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 12-01 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-02" target="_blank">
-<rect x="558" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="558" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 12-02 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-03" target="_blank">
-<rect x="576" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="576" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 12-03 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-04" target="_blank">
-<rect x="594" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="594" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 12-04 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-07" target="_blank">
-<rect x="612" y="321" width="14" height="14" rx="3" fill="#216e39">
+<rect x="612" y="293" width="14" height="14" rx="3" fill="#216e39">
 <title>신상윤 · 12-07 · 풀이 완료</title>
 </rect>
 </a>
-<text x="648" y="332" class="stat">이번달 참여 5회 · 최장 스트릭 19일</text>
+<text x="648" y="304" class="stat">이번달 참여 5회 · 최장 스트릭 19일</text>
 </svg>
