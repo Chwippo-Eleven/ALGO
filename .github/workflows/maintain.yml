@@ -1,0 +1,65 @@
+name: Maintain algorithm study
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - members.json
+      - problem-duty.json
+      - 'problem_solve/**'
+      - '.github/scripts/**'
+      - '.github/tests/**'
+      - '.github/workflows/maintain.yml'
+  schedule:
+    - cron: '0 18 * * 1-5'
+      timezone: Asia/Seoul
+  workflow_run:
+    workflows: ['Batch merge all PRs']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [normal, repair, refresh]
+        default: normal
+      target_date:
+        description: 'Repair: YYYY-MM-DD'
+        type: string
+      problem_title:
+        description: 'Repair: exact problem title'
+        type: string
+      problem_url:
+        description: 'Repair: original problem URL'
+        type: string
+      dry_run:
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: algo-maintenance-main
+  cancel-in-progress: false
+jobs:
+  maintain:
+    if: github.repository == 'Chwippo-Eleven/ALGO' && (github.event_name != 'push' || github.actor != 'github-actions[bot]') && (github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Reconcile and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TZ: Asia/Seoul
+          MODE: ${{ inputs.mode || 'normal' }}
+          TARGET_DATE: ${{ inputs.target_date || '' }}
+          PROBLEM_TITLE: ${{ inputs.problem_title || '' }}
+          PROBLEM_URL: ${{ inputs.problem_url || '' }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: bash .github/scripts/publish.sh

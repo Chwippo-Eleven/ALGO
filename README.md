@@ -21,6 +21,7 @@
  
 
 ## 👩‍👦‍👦 **스터디 멤버**
+<!-- ALGO_MEMBERS:START -->
 <table>
   <tr>
     <td align="center"><a href="https://github.com/oneul0"><img src="https://avatars.githubusercontent.com/oneul0" width="150px;" alt="oneul0"></a></td>
@@ -37,13 +38,13 @@
     <td align="center"><a href="https://github.com/yonseeee"><b>김세연</b></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
   </tr>
-    <tr>
+  <tr>
     <td align="center"><a href="https://github.com/ye0ngeun"><img src="https://avatars.githubusercontent.com/ye0ngeun" width="150px;" alt="ye0ngeun"></a></td>
     <td align="center"><a href="https://github.com/Woody-Hill"><img src="https://avatars.githubusercontent.com/Woody-Hill" width="150px;" alt="Woody-Hill"></a></td>
     <td align="center"><a href="https://github.com/yeeunma"><img src="https://avatars.githubusercontent.com/yeeunma" width="150px;" alt="yeeunma"></a></td>
@@ -58,13 +59,14 @@
     <td align="center"><a href="https://github.com/qkrcjsdlr10"><b>박천익</b></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=python&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=python&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
-    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white">
+    <td align="center"><img src="https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=python&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=python&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=openjdk&logoColor=white"></td>
   </tr>
 </table>
+<!-- ALGO_MEMBERS:END -->
 
 <br />
 
@@ -98,8 +100,8 @@
 
 <br />
 
-### 🟨 11-27 데일리 문제
-[적록색약](https://acmicpc.net/problem/10026)
+### 🟨 12-07 데일리 문제
+[회전 초밥](https://acmicpc.net/problem/2531)
 
 <br />
 
