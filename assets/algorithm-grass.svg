@@ -33,7 +33,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <a xlink:href="https://github.com/qkrcjsdlr10" target="_blank">
 <text x="0" y="136" class="name">박천익</text>
 </a>
-<text x="72" y="136" class="score">2590점</text>
+<text x="72" y="136" class="score">2650점</text>
 <rect x="125" y="124" width="88" height="17" rx="8.5" fill="#1f6feb"/>
 <text x="169.0" y="135.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
@@ -122,13 +122,13 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-04" target="_blank">
-<rect x="576" y="125" width="14" height="14" rx="3" fill="#ebedf0">
-<title>박천익 · 12-04 · 미제출</title>
+<rect x="576" y="125" width="14" height="14" rx="3" fill="#216e39">
+<title>박천익 · 12-04 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-07" target="_blank">
-<rect x="594" y="125" width="14" height="14" rx="3" fill="#ebedf0">
-<title>박천익 · 12-07 · 미제출</title>
+<rect x="594" y="125" width="14" height="14" rx="3" fill="#216e39">
+<title>박천익 · 12-07 · 풀이 완료</title>
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-08" target="_blank">
@@ -136,7 +136,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <title>박천익 · 12-08 · 미제출</title>
 </rect>
 </a>
-<text x="648" y="136" class="stat">이번달 참여 3회 · 최장 스트릭 90일</text>
+<text x="648" y="136" class="stat">이번달 참여 5회 · 최장 스트릭 92일</text>
 <a xlink:href="https://github.com/Woody-Hill" target="_blank">
 <text x="0" y="164" class="name">김준우</text>
 </a>
@@ -247,7 +247,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <a xlink:href="https://github.com/oneul0" target="_blank">
 <text x="0" y="192" class="name">김기훈</text>
 </a>
-<text x="72" y="192" class="score">2114점</text>
+<text x="72" y="192" class="score">2124점</text>
 <rect x="125" y="180" width="88" height="17" rx="8.5" fill="#1f6feb"/>
 <text x="169.0" y="191.5" class="badge" text-anchor="middle">DIAMOND</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-09" target="_blank">
@@ -346,11 +346,11 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-08" target="_blank">
-<rect x="612" y="181" width="14" height="14" rx="3" fill="#ebedf0">
-<title>김기훈 · 12-08 · 미제출</title>
+<rect x="612" y="181" width="14" height="14" rx="3" fill="#216e39">
+<title>김기훈 · 12-08 · 풀이 완료</title>
 </rect>
 </a>
-<text x="648" y="192" class="stat">이번달 참여 2회 · 최장 스트릭 67일</text>
+<text x="648" y="192" class="stat">이번달 참여 3회 · 최장 스트릭 67일</text>
 <a xlink:href="https://github.com/BBZJUN" target="_blank">
 <text x="0" y="220" class="name">강재준</text>
 </a>
