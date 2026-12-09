@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-08 데일리 문제
-[옥상 정원 꾸미기](https://acmicpc.net/problem/6198)
+### 🟨 12-09 데일리 문제
+[5월 식품들의 총매출 조회하기](https://school.programmers.co.kr/learn/courses/30/lessons/131117?language=mysql)
 
 <br />
 
