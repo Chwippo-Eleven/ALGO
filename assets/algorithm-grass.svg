@@ -568,7 +568,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <a xlink:href="https://github.com/yeeunma" target="_blank">
 <text x="0" y="276" class="name">마예은</text>
 </a>
-<text x="72" y="276" class="score">666점</text>
+<text x="72" y="276" class="score">676점</text>
 <rect x="125" y="264" width="88" height="17" rx="8.5" fill="#8250df"/>
 <text x="169.0" y="275.5" class="badge" text-anchor="middle">PLATINUM</text>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-11/11-12" target="_blank">
@@ -667,11 +667,11 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </rect>
 </a>
 <a xlink:href="https://github.com/Chwippo-Eleven/ALGO/tree/main/problem_solve/2026-12/12-11" target="_blank">
-<rect x="612" y="265" width="14" height="14" rx="3" fill="#ebedf0">
-<title>마예은 · 12-11 · 미제출</title>
+<rect x="612" y="265" width="14" height="14" rx="3" fill="#216e39">
+<title>마예은 · 12-11 · 풀이 완료</title>
 </rect>
 </a>
-<text x="648" y="276" class="stat">이번달 참여 0회 · 최장 스트릭 19일</text>
+<text x="648" y="276" class="stat">이번달 참여 1회 · 최장 스트릭 19일</text>
 <a xlink:href="https://github.com/Sangyoon-Shin" target="_blank">
 <text x="0" y="304" class="name">신상윤</text>
 </a>
