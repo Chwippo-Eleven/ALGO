@@ -3,7 +3,7 @@
 > 이 파일은 GitHub Actions가 자동으로 생성합니다.
 > 문제 중복 여부는 URL 기준으로 판단합니다.
 
-총 문제 수: **95**
+총 문제 수: **96**
 
 | 날짜 | 플랫폼 | 문제 | URL |
 |---|---|---|---|
@@ -102,3 +102,4 @@
 | 2026-12-08 | BOJ | 옥상 정원 꾸미기 | https://acmicpc.net/problem/6198 |
 | 2026-12-09 | PGS | 5월 식품들의 총매출 조회하기 | https://school.programmers.co.kr/learn/courses/30/lessons/131117?language=mysql |
 | 2026-12-10 | BOJ | 연구소 | https://acmicpc.net/problem/14502 |
+| 2026-12-11 | BOJ | 치킨 배달 | https://acmicpc.net/problem/15686 |

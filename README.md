@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-10 데일리 문제
-[연구소](https://acmicpc.net/problem/14502)
+### 🟨 12-11 데일리 문제
+[치킨 배달](https://acmicpc.net/problem/15686)
 
 <br />
 
