@@ -33,4 +33,4 @@ for comb in combinations(chickens,M):
         dist += c_dist
     answer = min(answer, dist)
 
-print(dist)
+print(answer)
