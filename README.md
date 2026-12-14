@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-11 데일리 문제
-[치킨 배달](https://acmicpc.net/problem/15686)
+### 🟨 12-14 데일리 문제
+[화산쇄설류](https://acmicpc.net/problem/16569)
 
 <br />
 
