@@ -1,8 +1,11 @@
-import java.io.*;
-import java.util.*;
-
-class Main {
-    public static void main(String[] args) throws Exception {
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-    }
-}
+-- 코드를 입력하세요
+SELECT P.PRODUCT_ID, 
+    P.PRODUCT_NAME, 
+    SUM(P.PRICE*O.AMOUNT) AS TOTAL_SALES
+FROM FOOD_PRODUCT AS P
+JOIN FOOD_ORDER AS O
+    ON P.PRODUCT_ID = O.PRODUCT_ID
+WHERE O.PRODUCE_DATE >= '2022-05-01'
+    AND O.PRODUCE_DATE < '2022-06-01'
+GROUP BY P.PRODUCT_ID, P.PRODUCT_NAME
+ORDER BY TOTAL_SALES DESC, P.PRODUCT_ID ASC;
