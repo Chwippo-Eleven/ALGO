@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-15 데일리 문제
-[괄호 변환](https://school.programmers.co.kr/learn/courses/30/lessons/60058)
+### 🟨 12-16 데일리 문제
+[문자열 폭발](https://acmicpc.net/problem/9935)
 
 <br />
 
