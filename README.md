@@ -101,7 +101,7 @@
 <br />
 
 ### 🟨 12-16 데일리 문제
-[문자열 폭발](https://acmicpc.net/problem/9935)
+[소문난 칠공주](https://acmicpc.net/problem/1941)
 
 <br />
 
