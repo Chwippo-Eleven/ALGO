@@ -3,7 +3,7 @@
 > 이 파일은 GitHub Actions가 자동으로 생성합니다.
 > 문제 중복 여부는 URL 기준으로 판단합니다.
 
-총 문제 수: **99**
+총 문제 수: **100**
 
 | 날짜 | 플랫폼 | 문제 | URL |
 |---|---|---|---|
@@ -106,3 +106,4 @@
 | 2026-12-14 | BOJ | 화산쇄설류 | https://acmicpc.net/problem/16569 |
 | 2026-12-15 | PGS | 괄호 변환 | https://school.programmers.co.kr/learn/courses/30/lessons/60058 |
 | 2026-12-16 | BOJ | 문자열 폭발 | https://acmicpc.net/problem/9935 |
+| 2026-12-21 | BOJ | 소문난 칠공주 | https://acmicpc.net/problem/1941 |
