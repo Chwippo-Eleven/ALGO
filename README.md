@@ -100,8 +100,8 @@
 
 <br />
 
-### 🟨 12-21 데일리 문제
-[소문난 칠공주](https://acmicpc.net/problem/1941)
+### 🟨 12-22 데일리 문제
+[주사위 굴리기](https://acmicpc.net/problem/14499)
 
 <br />
 
